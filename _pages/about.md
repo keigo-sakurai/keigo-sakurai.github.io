@@ -30,7 +30,7 @@ latest_posts:
   limit: 3
 ---
 
-I am an Assistant Professor at [Hokkaido University](https://www.global.hokudai.ac.jp/), working with the [Laboratory of Media Creation Methodology](https://www-lmd.ist.hokudai.ac.jp/). Since December 2026, I have also held a concurrent appointment at the [Education and Research Center for Mathematical and Data Science (MDSC)](https://www.mdsc.hokudai.ac.jp/), Hokkaido University. I received my Ph.D. in Information Science from Hokkaido University in September 2025, where I was a JSPS Research Fellow (DC1).
+I am an Assistant Professor at [Hokkaido University](https://www.global.hokudai.ac.jp/), working with the [Laboratory of Media Creation Methodology](https://www-lmd.ist.hokudai.ac.jp/). I also hold concurrent appointments at the [Data-Driven Interdisciplinary Research Emergence Department (D-RED)](https://d-red.research.hokudai.ac.jp/) and the [Education and Research Center for Mathematical and Data Science (MDSC)](https://www.mdsc.hokudai.ac.jp/), Hokkaido University. I received my Ph.D. in Information Science from Hokkaido University in September 2025, where I was a JSPS Research Fellow (DC1).
 
 My research focuses on **data mining centered on recommender systems**, applied across multiple domains including **music**, **finance**, and **fashion**. 
 Currently, I am particularly interested in **graph-based recommendation**, **sequential recommendation**, **generative retrieval and recommendation**, **explainability**, and **the use of large language models for recommendation** in various domains.
